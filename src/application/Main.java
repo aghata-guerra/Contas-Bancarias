@@ -22,7 +22,7 @@ public class Main {
 
         }
         System.out.println();
-        System.out.println("===Depositositando R$ 1000,00 e R$ 2000,00 na primeira conta===");
+        System.out.println("===Depositando R$ 1000,00 e R$ 2000,00 na primeira conta===");
         //Realizar dois depositos na primeira conta de R$ 1000,00 e R$ 2000,00, respectivamente.
         cb1.registrarDeposito(1000);
         cb1.registrarDeposito(2000);
@@ -30,7 +30,7 @@ public class Main {
         System.out.println(cb1);
         System.out.println();
         //Realizar um deposito na segunda conta de R$ 5000,00.
-        System.out.println("===Depositositando R$ 5000,00. na segunda conta===");
+        System.out.println("===Depositando R$ 5000,00. na segunda conta===");
         cb2.registrarDeposito(5000);
         //Mostrar o saldo atual.
         System.out.println(cb2);
@@ -46,7 +46,7 @@ public class Main {
 
         } else {
             //Se o saque não foi realizado, mostrar “Saldo insuficiênte”.
-            System.out.println("Saldo insuficiênte.");
+            System.out.println("Saldo insuficiente.");
         }
         System.out.println();
         //Realizar um saque de R$ 4000,00 na segunda conta.
@@ -56,7 +56,7 @@ public class Main {
             System.out.println(cb2);
             System.out.println("Saque realizado com sucesso");
         } else {
-            System.out.println("Saldo insuficiênte.");
+            System.out.println("Saldo insuficiente.");
         }
         System.out.println();
 
@@ -69,7 +69,7 @@ public class Main {
             System.out.println("Saque realizado com sucesso");
 
         } else {
-            System.out.println("Saldo insuficiênte.");
+            System.out.println("Saldo insuficiente.");
         }
         System.out.println();
         //Altere o limite de crédito da segunda conta para R$ 5000,00.
